@@ -1,6 +1,6 @@
 ### Yinzhao (Louis) Liu
 
-MS in Operations Research at Columbia University; BS in Applied Mathematics and Computer Science at Tufts. I work on data pipelines, machine learning and LLM agents, with a bias toward systems whose numbers are computed in code and whose claims can be checked.
+MS in Operations Research at Columbia University; BS in Applied Mathematics and Computer Science at Tufts. I work on data pipelines, machine learning and LLM agents.
 
 **Featured**
 
